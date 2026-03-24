@@ -26,7 +26,7 @@ are never marked stale between events.
 
 ## Configuration
 
-Copy `include/config.h.example` to `include/config.h` and fill in:
+Copy `config.h.example` to `include/config.h` and fill in:
 
 ```cpp
 #define WIFI_SSID      "your_ssid"
