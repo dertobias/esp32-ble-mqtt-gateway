@@ -1,0 +1,18 @@
+#pragma once
+
+#define WIFI_SSID       "your_ssid"
+#define WIFI_PASSWORD   "your_password"
+
+#define MQTT_SERVER     "192.168.x.x"
+#define MQTT_PORT       1883
+#define MQTT_CLIENT_ID  "esp32-ble-gateway"
+
+// Timezone offsets in seconds.
+// CET/CEST (Central Europe): gmtOffset=3600, daylightOffset=3600
+// UTC: both 0
+#define GMT_OFFSET_SEC      3600
+#define DAYLIGHT_OFFSET_SEC 3600
+
+// All sensor topics publish under this root.
+// Example: homeautomation/sensors/essxiaobme280/temperature
+#define TOPIC_ROOT      "homeautomation/sensors"
