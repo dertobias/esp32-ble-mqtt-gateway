@@ -45,7 +45,7 @@ const int daylightOffset_sec = DAYLIGHT_OFFSET_SEC;
 // ==================== STATE ====================
 
 static std::set<String> WHITELIST_MACS;
-static std::vector<String> WHITELIST_NAME_SUBSTR = {"XIAO", "ESS"};
+static std::vector<String> WHITELIST_NAME_SUBSTR = {"XIAO"};
 static const std::vector<String> IMMEDIATE_NAME_SUBSTR = {"PIR", "MOTION", "OCCUPANCY"};
 
 static std::map<String, uint32_t> deviceIntervals;         // MAC → interval (s)
